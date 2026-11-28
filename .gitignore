@@ -1,0 +1,12 @@
+#virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# ratsers
+*.tif
+*.tiff
+
+# zip files
+*.zip

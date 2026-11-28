@@ -1,17 +1,14 @@
 [project]
-name = "geodev-uv"
+name = "geodev-lab-project"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-requires-python = ">=3.15"
+description = "GeoDev Lab Africa: paved road accessibility in Alimosho LGA, Lagos"
+requires-python = ">=3.12"
 dependencies = [
     "geopandas>=1.2.0",
+    "matplotlib>=3.11.2",
     "pandas>=3.1.0",
+    "rasterio>=1.5.2",
 ]
 
-[project.scripts]
-geodev-uv = "geodev_uv:main"
-
-[build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
