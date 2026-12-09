@@ -56,3 +56,7 @@ Full source links, versions and dates are in [project-brief.md](project-brief.md
 ## Month 2 reflection
 
 The idea that finally clicked this month was that a function has to use the inputs it is given: my Week 8 function ignored its filename and column arguments and summarised the same column twice, and fixing that showed me why Week 9's small functions with one job each are easier to trust. What is still fuzzy is how pyproject.toml, uv.lock and the virtual environment fit together, because I can run uv add and uv run but I struggled to work out what went wrong when the project would not build. My capstone shows that all 1,743 of my paved roads have both a length (averaging about 123 m, up to about 1,094 m) and a speed estimate (from 5 to 80 km/h, averaging about 49), so unlike the surface column, which was empty for most roads, these fields are complete for the paved roads I analysed. That makes them a good base for upgrading my Month 1 straight-line distance question to a travel-time one.
+
+## Month 3: geospatial Python and automation
+
+- Week 10: GeoPandas. Loaded, checked, joined and mapped my Alimosho settlement extents layer in code. ([week notes](month-03/week-10/README.md), [map](month-03/week-10/my_map.png))
