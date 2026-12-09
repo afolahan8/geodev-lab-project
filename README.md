@@ -62,3 +62,7 @@ The idea that finally clicked this month was that a function has to use the inpu
 - Week 10: GeoPandas. Loaded, checked, joined and mapped my Alimosho settlement extents layer in code. ([week notes](month-03/week-10/README.md), [map](month-03/week-10/my_map.png))
 
 ![Settled areas more than 500 m from a paved road, Alimosho LGA](month-03/week-10/my_map.png)
+
+- Week 11: CRS and spatial operations. Reprojected to EPSG:32631 and measured the straight-line distance from each settlement to its nearest paved road: 2,985 of 8,313 settlements (35.9%) are more than 500 m away. ([week notes](month-03/week-11/README.md), [map](month-03/week-11/gap_grid_map.png))
+
+![Settlements per 1 km cell more than 500 m from a paved road, Alimosho LGA](month-03/week-11/gap_grid_map.png)
