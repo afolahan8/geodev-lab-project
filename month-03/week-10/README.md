@@ -29,6 +29,8 @@ The national GRID3 files are about 2 GB each, too big for GitHub, so [prepare_al
 | [my_join.py](my_join.py) | Joins my Month 1 paved roads table (`docs/paved_roads.csv`, exported from QGIS) onto the paved roads I cut out in Python, by road `id` | 1,712 of 1,712 Python roads matched on the first try; speed estimate agrees for all 1,712. 31 roads in the Month 1 CSV are not in the Python layer |
 | [my_map.py](my_map.py) | Repeats the Month 1 method in code (500 m buffer around paved roads, then the settled area outside it) and maps it | [my_map.png](my_map.png): 71.99 km² of 166.02 km² settled area (43.4%) is more than 500 m from a paved road; 3,549 settlements have some area beyond 500 m |
 
+![Settled areas more than 500 m from a paved road, Alimosho LGA](my_map.png)
+
 **What the join showed:** the 31 extra roads in my Month 1 CSV do not appear anywhere in my current national roads file, so my Month 1 export probably came from an earlier version of the GRID3 roads download. That is why Python finds 1,712 paved roads, not the 1,743 I reported in Month 1, and why 3,549 settlements (not 3,467) have area beyond 500 m. I need to confirm the dataset version before I update the Month 1 figures.
 
 **Caveats (as in Month 1):** roads with an empty surface value are not counted as paved, so the gaps may be overstated; distances are straight-line, not travel distance.

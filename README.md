@@ -60,3 +60,5 @@ The idea that finally clicked this month was that a function has to use the inpu
 ## Month 3: geospatial Python and automation
 
 - Week 10: GeoPandas. Loaded, checked, joined and mapped my Alimosho settlement extents layer in code. ([week notes](month-03/week-10/README.md), [map](month-03/week-10/my_map.png))
+
+![Settled areas more than 500 m from a paved road, Alimosho LGA](month-03/week-10/my_map.png)
