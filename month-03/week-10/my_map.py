@@ -36,8 +36,10 @@ ax.legend(
         Patch(color="#C9D6DF", label="Settled area within 500 m"),
         Line2D([0], [0], color="#1F3B4D", linewidth=1.2, label="Paved road"),
     ],
-    loc="upper right",
-    fontsize=8,
+    loc="center left",
+    bbox_to_anchor=(1.02, 0.5),
+    frameon=False,
+    fontsize=9,
 )
 ax.annotate(
     "Data: GRID3 Nigeria (boundary, roads, settlement extents). EPSG:32631. "
