@@ -1,0 +1,21 @@
+2026-12-10 02:25:48,546  INFO  Converted akinyele.csv: 29 points
+2026-12-10 02:25:48,565  ERROR  Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-10 02:25:48,685  INFO  Converted ibadan_north.csv: 28 points
+2026-12-10 02:25:48,789  INFO  Converted ibadan_north_east.csv: 21 points
+2026-12-10 02:25:48,929  INFO  Converted ibadan_south_west.csv: 17 points
+2026-12-10 02:25:49,041  INFO  Converted ido.csv: 10 points
+2026-12-10 02:25:49,050  INFO  Finished 6 files in 1.6 seconds
+2026-12-10 02:25:51,127  INFO  Skipping akinyele.csv, output already exists
+2026-12-10 02:25:51,131  ERROR  Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-10 02:25:51,133  INFO  Skipping ibadan_north.csv, output already exists
+2026-12-10 02:25:51,133  INFO  Skipping ibadan_north_east.csv, output already exists
+2026-12-10 02:25:51,134  INFO  Skipping ibadan_south_west.csv, output already exists
+2026-12-10 02:25:51,134  INFO  Skipping ido.csv, output already exists
+2026-12-10 02:25:51,142  INFO  Finished 6 files in 0.0 seconds
+2026-12-10 02:31:03,346  INFO  Skipping akinyele.csv, output already exists
+2026-12-10 02:31:03,553  INFO  Converted egbeda.csv: 15 points
+2026-12-10 02:31:03,554  INFO  Skipping ibadan_north.csv, output already exists
+2026-12-10 02:31:03,554  INFO  Skipping ibadan_north_east.csv, output already exists
+2026-12-10 02:31:03,555  INFO  Skipping ibadan_south_west.csv, output already exists
+2026-12-10 02:31:03,556  INFO  Skipping ido.csv, output already exists
+2026-12-10 02:31:03,563  INFO  Finished 6 files in 0.2 seconds

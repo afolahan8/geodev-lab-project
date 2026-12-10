@@ -70,3 +70,5 @@ The idea that finally clicked this month was that a function has to use the inpu
 - Week 12: Rasters. Computed NDVI for Alimosho LGA (Landsat 9, 28 January 2026) and summarised it, with mean elevation, per 1 km grid cell: cells where half or more of the settlements are over 500 m from a paved road are greener (mean NDVI 0.33 against 0.23) and lower-lying. ([week notes](month-03/week-12/README.md), [map](month-03/week-12/my_map.png))
 
 ![NDVI of Alimosho LGA, Landsat 9, 28 January 2026](month-03/week-12/my_map.png)
+
+- Week 13: Batch processing. my_batch.py clips each raster to Alimosho LGA and summarises it, for every file in a folder, and logs each run. ([week notes](month-03/week-13/README.md))

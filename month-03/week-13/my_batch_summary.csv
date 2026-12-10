@@ -1,0 +1,7 @@
+file,status,crs,unit,valid_cells,mean,min,max,error
+deliberately_broken.tif,failed,,,,,,,'data\raw\deliberately_broken.tif' not recognized as being in a supported file format.
+dem.tif,failed,,,,,,,"does not cover Alimosho (raster bounds (596802.324, 815561.254, 604032.324, 825011.254) in EPSG:32631)"
+LC09_L2SP_191055_20260128_20260129_02_T1_SR_B3.TIF,done,EPSG:32631,reflectance,197330,0.16,0.0,0.703,
+LC09_L2SP_191055_20260128_20260129_02_T1_SR_B4.TIF,done,EPSG:32631,reflectance,200241,0.179,0.0,0.789,
+LC09_L2SP_191055_20260128_20260129_02_T1_SR_B5.TIF,done,EPSG:32631,reflectance,202968,0.287,0.052,0.91,
+n06_e003_1arc_v3.tif,done,EPSG:4326,metres,193744,23.989,-6.0,69.0,

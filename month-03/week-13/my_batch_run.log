@@ -1,0 +1,10 @@
+2026-12-10 02:31:18,183  INFO  Found 6 rasters in data\raw
+2026-12-10 02:31:18,256  INFO  GDAL signalled an error: err_no=4, msg="`data\\raw\\deliberately_broken.tif' not recognized as being in a supported file format."
+2026-12-10 02:31:18,256  ERROR  Failed on deliberately_broken.tif: 'data\raw\deliberately_broken.tif' not recognized as being in a supported file format.
+2026-12-10 02:31:18,376  ERROR  Failed on dem.tif: does not cover Alimosho (raster bounds (596802.324, 815561.254, 604032.324, 825011.254) in EPSG:32631)
+2026-12-10 02:31:18,490  INFO  Clipped LC09_L2SP_191055_20260128_20260129_02_T1_SR_B3.TIF: 197330 valid cells, mean 0.160 reflectance
+2026-12-10 02:31:18,584  INFO  Clipped LC09_L2SP_191055_20260128_20260129_02_T1_SR_B4.TIF: 200241 valid cells, mean 0.179 reflectance
+2026-12-10 02:31:18,690  INFO  Clipped LC09_L2SP_191055_20260128_20260129_02_T1_SR_B5.TIF: 202968 valid cells, mean 0.287 reflectance
+2026-12-10 02:31:18,749  WARNING  CPLE_IllegalArg in n06_e003_1arc_v3_alimosho.tif: BLOCKXSIZE can only be used with TILED=YES
+2026-12-10 02:31:18,756  INFO  Clipped n06_e003_1arc_v3.tif: 193744 valid cells, mean 23.989 metres
+2026-12-10 02:31:18,766  INFO  Finished 6 files in 0.7 seconds

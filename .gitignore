@@ -10,3 +10,6 @@ __pycache__/
 
 # zip files
 *.zip
+
+# converted GeoPackages from the Week 13 batch (summary and log are committed instead)
+data/processed/lga_points/
