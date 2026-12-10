@@ -66,3 +66,7 @@ The idea that finally clicked this month was that a function has to use the inpu
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32631 and measured the straight-line distance from each settlement to its nearest paved road: 2,985 of 8,313 settlements (35.9%) are more than 500 m away. ([week notes](month-03/week-11/README.md), [map](month-03/week-11/gap_grid_map.png))
 
 ![Settlements per 1 km cell more than 500 m from a paved road, Alimosho LGA](month-03/week-11/gap_grid_map.png)
+
+- Week 12: Rasters. Computed NDVI for Alimosho LGA (Landsat 9, 28 January 2026) and summarised it, with mean elevation, per 1 km grid cell: cells where half or more of the settlements are over 500 m from a paved road are greener (mean NDVI 0.33 against 0.23) and lower-lying. ([week notes](month-03/week-12/README.md), [map](month-03/week-12/my_map.png))
+
+![NDVI of Alimosho LGA, Landsat 9, 28 January 2026](month-03/week-12/my_map.png)
