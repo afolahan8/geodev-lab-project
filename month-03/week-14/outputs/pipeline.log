@@ -1,0 +1,7 @@
+2026-12-10 02:50:56,681 INFO Loaded 12 wards, 41 facilities, 12 population rows
+2026-12-10 02:50:56,690 INFO Reprojected everything to EPSG:32631
+2026-12-10 02:50:57,034 INFO Analysis complete
+2026-12-10 02:50:57,035 INFO Check passed: all 41 facilities counted once
+2026-12-10 02:50:57,037 INFO Check passed: every percentage is between 0 and 100
+2026-12-10 02:50:58,822 INFO Wrote outputs to month-03\week-14\outputs
+2026-12-10 02:50:58,824 INFO Pipeline finished in 2.4 seconds
