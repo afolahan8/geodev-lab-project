@@ -1,7 +1,11 @@
-2026-12-10 02:50:56,681 INFO Loaded 12 wards, 41 facilities, 12 population rows
-2026-12-10 02:50:56,690 INFO Reprojected everything to EPSG:32631
-2026-12-10 02:50:57,034 INFO Analysis complete
-2026-12-10 02:50:57,035 INFO Check passed: all 41 facilities counted once
-2026-12-10 02:50:57,037 INFO Check passed: every percentage is between 0 and 100
-2026-12-10 02:50:58,822 INFO Wrote outputs to month-03\week-14\outputs
-2026-12-10 02:50:58,824 INFO Pipeline finished in 2.4 seconds
+2026-12-10 02:56:39,415 INFO Loaded 1 boundary, 1712 paved roads, 8313 settlement points, 8313 building-count rows
+2026-12-10 02:56:39,517 INFO Reprojected everything to EPSG:32631
+2026-12-10 02:56:41,989 INFO Settlements more than 500 m from a paved road: 2985 of 8313 (35.9%)
+2026-12-10 02:56:41,990 INFO Buildings in those settlements: 197474 of 519594 (38.0%)
+2026-12-10 02:56:41,990 INFO Analysis complete: 223 cells
+2026-12-10 02:56:41,992 INFO Check passed: all 8313 settlements counted once
+2026-12-10 02:56:41,997 INFO Check passed: every percentage is between 0 and 100
+2026-12-10 02:56:41,998 INFO Check passed: every mean NDVI is between -1 and 1
+2026-12-10 02:56:41,999 INFO Check passed: cells cover 182.7 km2 of the LGA's 182.7 km2
+2026-12-10 02:56:43,480 INFO Wrote outputs to month-03\week-14\outputs
+2026-12-10 02:56:43,481 INFO Pipeline finished in 4.4 seconds

@@ -72,3 +72,11 @@ The idea that finally clicked this month was that a function has to use the inpu
 ![NDVI of Alimosho LGA, Landsat 9, 28 January 2026](month-03/week-12/my_map.png)
 
 - Week 13: Batch processing. my_batch.py clips each raster to Alimosho LGA and summarises it, for every file in a folder, and logs each run. ([week notes](month-03/week-13/README.md))
+
+- Week 14: Pipeline. One command builds nine indicators for every 1 km cell of Alimosho LGA, including the settlements and buildings more than 500 m from a paved road, the share of each cell's area out of reach, mean elevation and mean NDVI. It also checks the results and logs the run. ([month README](month-03/README.md), [week notes](month-03/week-14/README.md), [map](month-03/week-14/outputs/road_access_map.png))
+
+![Buildings more than 500 m from a paved road per 1 km cell, Alimosho LGA](month-03/week-14/outputs/road_access_map.png)
+
+### Month 3 reflection
+
+The idea that finally clicked this month was that a wrong number can look right: my first NDVI reached 3.57 until I applied the Landsat valid range, so the checks in my pipeline test for exactly that kind of mistake instead of trusting that a script which runs is a script which is right. What is still fuzzy is the raster side: how a raster's transform turns rows and columns into coordinates, and what really happens to the cells when a raster is reprojected. My pipeline shows that 38% of Alimosho's buildings (197,474 of 519,594) are in settlements more than 500 m from a paved road, concentrated in a few greener, lower-lying clusters in the west, centre, north-east and south. But only about 7.6% of roads are recorded as paved, so my next step is to find better road-surface data before calling these real gaps.
